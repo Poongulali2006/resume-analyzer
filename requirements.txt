@@ -1,0 +1,8 @@
+streamlit
+pdfplumber
+nltk
+matplotlib
+numpy
+fpdf2
+streamlit-lottie
+requests
